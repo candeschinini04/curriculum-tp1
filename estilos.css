@@ -3,70 +3,120 @@
 
 @font-face {
     font-family: truculenta;
-    src: url(Truculenta-VariableFont_opsz\,wdth\,wght.ttf) format(truetype);
-    font-wight: normal;
+    src: url("font/Truculenta-VariableFont_opsz,wdth,wght.ttf") format('truetype');
+    font-weight: normal;
     font-style: normal;
 }
 
 * {
     font-family: "Raleway", sans-serif;
+    margin: 0%;
+    padding: 0%;
 }
+
 
 body {
-    background-color: rgb(250, 247, 238);
+    background-image: url("img/fondo.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 15px;
+}
+
+main {
+    margin-bottom: 40px;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.cv-flex {
+    display: flex;
+    align-items: flex-start;
+    gap: 5px;
+    margin-bottom: 30px;
+}
+
+.imagencv {
+    padding: 10px;
+}
+
+.cv-flex p {
+    flex: 1;
 }
 
 
-
-
-
-
-h1 {
-    font-family: 'truculenta', monospace;
-    font-size: 3.2rem;
-    background-color: rgb(250, 235, 215);
-    text-align: center;
+.sobremi {
+    padding: 30px 0px;
 }
 
-h2 {
-    font-size: 2rem;
-    font-family: 'truculenta', monospace;
-    background-color: rgb(250, 235, 215);
-    ;
-    text-align: center;
-}
 
-h5 {
-    font-size: 1.3rem;
-    font-family: 'truculenta', monospace;
-    background-color: rgb(247, 224, 195);
-    text-align: center;
-}
-
-h1,
+.comienzo h1,
 h2,
 h5 {
-    margin: 0;
+    font-family: 'Truculenta', monospace;
+    background-color: rgb(250, 235, 215);
+    text-align: center;
 }
 
-h3 {
-    text-decoration: underline;
+
+h5 {
+    background-color: rgb(247, 224, 195);
 }
+
+
+
+h3 {
+    font-family: 'truculenta', monospace;
+    color: rgb(56, 44, 0);
+    font-size: 1.3rem;
+    padding: 0px 30px;
+}
+
+
+
+.contenido {
+    display: flex;
+    justify-content: center;
+    padding: 5px 20px 5px 0px;
+    line-height: 1.8;
+}
+
 
 a {
     text-decoration: overline;
 }
 
+
 p {
     text-wrap-style: balance;
+    padding: 30px 20px;
+    line-height: 1.5;
 }
 
 ul {
     text-wrap-style: balance;
 }
 
+
+h4 {
+    color: rgb(104, 81, 0);
+}
+
+
+
 footer {
     background-color: rgb(250, 235, 215);
     text-align: center;
     color: rgb(122, 121, 121);
+    border-radius: 10px;
+    width: 97%;
+    height: 90%;
+    max-height: 50vh;
+    padding: 15px;
 }
